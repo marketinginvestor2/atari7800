@@ -1,0 +1,33 @@
+body {
+  background-color: #050505;
+  color: white;
+}
+
+.wood-grain {
+  background: repeating-linear-gradient(
+    45deg,
+    #3d2314,
+    #3d2314 10px,
+    #4a2c1a 10px,
+    #4a2c1a 20px
+  );
+}
+
+.scanline {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0),
+    rgba(255,255,255,0) 50%,
+    rgba(0,0,0,0.1) 50%,
+    rgba(0,0,0,0.1)
+  );
+  background-size: 100% 4px;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.3;
+}
